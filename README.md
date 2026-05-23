@@ -2,7 +2,7 @@
 # E-Commerce Sales Data Analysis
 
 A data analysis project completed during my virtual internship at DecodesLab.
-The project was carried out weekly across three stages using Excel, SQL, and Power BI.
+The project was carried out weekly across three stages using Excel, Power BI , and SQL.
 
 ## Project Overview
 This project involves the analysis of an e-commerce sales dataset
