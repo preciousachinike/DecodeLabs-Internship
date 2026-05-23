@@ -7,7 +7,7 @@ The project was carried out weekly across three stages using Excel, Power BI , a
 ## Project Overview
 This project involves the analysis of an e-commerce sales dataset
 completed during a virtual internship at DecodesLab. The work was
-structured weekly and covered three stages — data cleaning in Excel,
+structured weekly and covered three stages: data cleaning in Excel,
 exploratory data analysis using Excel and Power BI, and data querying
 using SQL. The goal was to understand sales performance, customer
 behaviour, and product trends from the dataset.
@@ -52,4 +52,4 @@ behaviour, and product trends from the dataset.
 
 ## Author
 **Precious Achinike**
-Data Analysis Intern — DecodesLab
+Data Analysis Intern, DecodesLab
